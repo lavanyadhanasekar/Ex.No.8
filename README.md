@@ -44,9 +44,35 @@ To demonstrate the ability of text-to-image generation tools to reproduce an exi
 6.	Save and Document: Save the generated image and document your prompt alongside any observations on how the output compares to the original.
 ## Deliverables:
 1.	The Original Image: Provided image for reference.
+
+<img width="421" height="280" alt="Screenshot 2026-12-26 134736" src="https://github.com/user-attachments/assets/97614c50-751a-4152-915d-00311b980595" />
+
 2.	The Final Generated Image: The image created using your refined prompt.
+Basic Prompt (Initial Analysis)
+
+
+Prompt: "A wooden study desk with a laptop and books next to a window with autumn trees outside. There is an office chair and a corkboard wall."
+
+Refined Prompt (Adding Specificity and Constraints)
+This prompt incorporates specific details identified in the image analysis (colors, specific object placements, and text elements).
+
+Prompt: "A detailed, realistic photograph of an organized light wood study desk in a room with warm, ambient lighting. A gray ergonomic office chair is pulled up to the desk. On the desk surface is an open MacBook laptop displaying code and a web browser, a stack of books with the 'Python for Data Science' book prominent, a ceramic mug with colored pens, an open notebook with handwriting, a small potted succulent, a white water bottle, and a modern LED desk lamp. A large window to the left reveals a view of distant autumn trees with red and gold foliage. The wall behind the desk is a corkboard covered in pins, a 2024 calendar, a photograph of three friends, and several motivational notes with handwriting."
+
+Final Production Prompt (For Highest Fidelity and Realism)
+This final iteration is designed to guide the model to capture the exact composition and specific character details.
+
+Prompt: "A photorealistic, highly detailed indoor scene of the cozy student study corner from image_8.png. The perspective is maintained. All core elements—the specific MacBook configuration (code screen), the exact order of the book stack (with legible 'Python for Data Science' text), the unique handwritten notes on the corkboard ('I motivational notes you note...'), and the photo of the three women—are reproduced with high fidelity. The natural light filtering from the large left window is soft and directional, highlighting the wood grain of the desk. The view outside shows the exact dense, colorful autumn tree line. Textures (cork, wood, fabric chair) are extremely detailed. Grain is present, making it look like a high-end film photo."
+
+
+
 3.	Prompts Used: The text prompts created during the experiment.
+<img width="842" height="477" alt="Screenshot 2026-12-26 134811" src="https://github.com/user-attachments/assets/44134fdd-bc81-42aa-914b-969c354b2fed" />
+
+
 4.	Comparison Report: A report highlighting the differences and similarities between the original and generated images, along with any adjustments made to the prompt.
+<img width="1248" height="635" alt="Screenshot 2026-12-26 135149" src="https://github.com/user-attachments/assets/ca90629a-f088-4a17-ac06-8038a6ef2ed8" />
+
+
 
 ## Conclusion:
 By using detailed and well-crafted prompts, text-to-image generation models can be effective in reproducing an image closely. The quality of the generated image depends on how accurately the prompt describes the image's key elements. The experiment demonstrates the importance of prompt refinement and iteration when working with AI tools to achieve desired outcomes. With practice, the model can generate images that closely match real-world visuals, which is useful for creative and practical applications.
